@@ -513,7 +513,3 @@ MFU is reported only when peak compute capacity is known for the local training 
 ## Rollout
 
 [[autodoc]] trl.experimental.async_grpo.Rollout
-
-## RolloutWorkerProtocol
-
-[[autodoc]] trl.experimental.async_grpo.async_grpo_trainer.RolloutWorkerProtocol
